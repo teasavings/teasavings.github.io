@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://teasavings.github.io/sitemap.xml
